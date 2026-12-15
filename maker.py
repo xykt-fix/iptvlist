@@ -5,7 +5,7 @@ import re
 from pathlib import Path
 
 COUNTRY_CODES = {
-    "bulgaria": "BG", "usa": "US", "spain": "ES",
+    "bg": "BG", "international": "US", "es": "ES",
 }
 
 
