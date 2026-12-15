@@ -28,5 +28,5 @@ The less channels we support the better.
 - **Only free channels**
 
  Only you should import provided for free links.
-- No paid channels
+- No channel categories such as Violent content, 
 - No DVBT channel link (dvb://)
