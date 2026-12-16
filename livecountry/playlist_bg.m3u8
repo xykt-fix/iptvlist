@@ -1,7 +1,9 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="BNT 1" tvg-logo="" tvg-id="" tvg-chno="1" tvg-country="bg" group-title="bg", BNT 1
+#EXTINF:-1 tvg-name="BNT 1" tvg-logo="" tvg-id="BNT1.bg" tvg-chno="1" tvg-country="bg" group-title="bg", BNT 1
 https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiI0NzYiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6IjE5OF8yM18yMTNfMTYzXzg4ODgiLCJ0cyI6MTc5NjYwMDk5Mjk4OH0
-#EXTINF:-1 tvg-name="BNT 2" tvg-logo="" tvg-id="" tvg-chno="2" tvg-country="bg" group-title="bg", BNT 2
+#EXTINF:-1 tvg-name="BNT 2" tvg-logo="" tvg-id="BNT2.bg" tvg-chno="2" tvg-country="bg" group-title="bg", BNT 2
 https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiI0NzciLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6ImIybWlycm9yIiwidHMiOjE3OTcyMTQ1MTQwMjd9
-#EXTINF:-1 tvg-name="BNT 3" tvg-logo="" tvg-id="" tvg-chno="3" tvg-country="bg" group-title="bg", BNT 3
+#EXTINF:-1 tvg-name="BNT 3" tvg-logo="" tvg-id="BNT3.bg" tvg-chno="3" tvg-country="bg" group-title="bg", BNT 3
 https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiI0NzgiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6IjE5NV82M18zMF8xNDNfMTMzOSIsInRzIjoxNzk3MjE0OTQ0NjM0fQ
+#EXTINF:-1 tvg-name="BNT 4" tvg-logo="" tvg-id="BNT4.bg" tvg-chno="4" tvg-country="bg" group-title="bg", BNT 4
+http://78.83.191.18:8000/play/a04u
